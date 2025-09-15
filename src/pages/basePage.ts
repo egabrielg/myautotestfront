@@ -1,0 +1,17 @@
+import { Page } from 'playwright';
+
+export default class BasePage {
+  protected page: Page;
+
+  constructor(page: Page) {
+    this.page = page;
+  }
+
+  async navigate(url: string) {
+    await this.page.goto(url);
+  }
+
+  async getText(selector: string) {
+    return this.page.textContent(selector);
+  }
+}
