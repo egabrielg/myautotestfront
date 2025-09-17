@@ -25,5 +25,4 @@ Patrón aplicado: Page Object Model (POM).
 ## Instalación (local)
 
 Instala dependencias:
-```bash
 npm install
